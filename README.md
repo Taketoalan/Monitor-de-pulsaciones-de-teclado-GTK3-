@@ -1,3 +1,5 @@
+# Monitor de pulsaciones de teclado (GTK3)
+
 Aplicación en C con interfaz GTK3 que muestra en pantalla las teclas que
 pulsas y genera un archivo de log con cada evento.
 
